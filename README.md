@@ -32,8 +32,6 @@ Buy a one-time license key on [fixitdaily.org/simudaily](https://fixitdaily.org/
 
 ## Install in four steps
 
-📘 **Full step-by-step guide (install, license, payment, troubleshooting): [INSTALL.md](INSTALL.md)**
-
 1. Click **Download** above and save the ZIP.
 2. Right-click the ZIP → **Extract All**.
 3. Open the folder and start **SimuDaily Setup.exe** → **Install**.
