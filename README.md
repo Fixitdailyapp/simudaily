@@ -5,7 +5,7 @@ One app for design, simulation and learning — made by [FixIt Daily](https://fi
 
 ### [⬇ Download SimuDaily for Windows (free)](https://github.com/fixitdailyapp/simudaily/releases/latest/download/SimuDaily-Windows-x64.zip)
 
-Version 2.1.1 · Windows 10 / 11, 64-bit · about 110 MB · [All versions](https://github.com/fixitdailyapp/simudaily/releases)
+Version 2.3.0 · Windows 10 / 11, 64-bit · about 110 MB · [All versions](https://github.com/fixitdailyapp/simudaily/releases)
 
 ![Drawing a control circuit](images/1-drawing.png)
 
@@ -26,7 +26,7 @@ Buy a one-time license key on [fixitdaily.org/simudaily](https://fixitdaily.org/
 | Check (finds mistakes) and Explain | VFD, star-delta, two speed and DC motors, pneumatics |
 | Timing diagram on screen | Wizard and "Describe what you need" |
 | Open and simulate all ready drawings | PDF, print, picture, SVG and parts list export |
-| Own projects: one sheet, up to 40 devices | Panel layout and 3D view, unlimited sheets and devices |
+| Own projects: one sheet, up to 40 devices | Panel layout and live 3D panel, unlimited sheets and devices |
 
 ![Simulation and timing diagram](images/2-simulation.png)
 
@@ -47,10 +47,10 @@ Buy a one-time license key on [fixitdaily.org/simudaily](https://fixitdaily.org/
 
 ## Check your download (optional)
 
-SHA-256 of `SimuDaily-Windows-x64.zip` (version 2.1.1):
+SHA-256 of `SimuDaily-Windows-x64.zip` (version 2.3.0):
 
 ```
-1be805653ad9967d72e5b3fdaf7c2befe058ccb9d557b30224e1016c652e6063
+9f82cebd363e442af18029339863f0f465844bc16e138f75875c03540384f9fd
 ```
 
 In Windows PowerShell: `Get-FileHash .\SimuDaily-Windows-x64.zip`
