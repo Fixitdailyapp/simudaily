@@ -5,7 +5,7 @@ One app for design, simulation and learning — made by [FixIt Daily](https://fi
 
 ### [⬇ Download SimuDaily for Windows (free)](https://github.com/fixitdailyapp/simudaily/releases/latest/download/SimuDaily-Windows-x64.zip)
 
-Version 2.8.0 · Windows 10 / 11, 64-bit · about 110 MB · [All versions](https://github.com/fixitdailyapp/simudaily/releases)
+Version 2.8.1 · Windows 10 / 11, 64-bit · about 110 MB · [All versions](https://github.com/fixitdailyapp/simudaily/releases)
 
 ![Drawing a control circuit](images/1-drawing.png)
 
@@ -47,10 +47,10 @@ Buy a one-time license key on [fixitdaily.org/simudaily](https://fixitdaily.org/
 
 ## Check your download (optional)
 
-SHA-256 of `SimuDaily-Windows-x64.zip` (version 2.8.0):
+SHA-256 of `SimuDaily-Windows-x64.zip` (version 2.8.1):
 
 ```
-c412fecd87d489ca216369e6d784bb02e95bf558f738f71a81a18fce99b35703
+0c9718de84ad25b2b0b8d66a4baf965c8a3bc10dce428550727f738b7c42d241
 ```
 
 In Windows PowerShell: `Get-FileHash .\SimuDaily-Windows-x64.zip`
